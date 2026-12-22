@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMAN AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#080d1c;color:white}
+header{padding:22px;text-align:center;background:#111a30}
+header h1{color:#55d9ff;margin:0}
+main{max-width:900px;margin:30px auto;padding:15px}
+h2{text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#151f36;padding:22px;border:1px solid #293957;border-radius:15px}
+.card h3{color:#55d9ff}
+button{background:#087fbd;color:white;border:0;padding:12px 18px;border-radius:8px;cursor:pointer}
+textarea,input{width:100%;padding:12px;margin:10px 0;background:#0b1427;color:white;border:1px solid #40516d;border-radius:8px}
+#result{white-space:pre-wrap;line-height:1.6}
+footer{text-align:center;padding:30px;color:#9ba9c3}
+</style>
+</head>
+<body>
+<header>
+<h1>⚡ AMAN AI</h1>
+<p>One Platform. Unlimited Possibilities.</p>
+</header>
+<main>
+<h2>Welcome to AMAN AI</h2>
+<p style="text-align:center">Research • Rankings • Images • Videos • YouTube</p>
+<div class="grid">
+<div class="card">
+<h3>🌐 Live Research</h3>
+<input id="research" placeholder="Enter research topic">
+<button onclick="search()">Research</button>
+</div>
+<div class="card">
+<h3>🏆 Global Rankings</h3>
+<input id="ranking" placeholder="Example: Top 50 brands">
+<button onclick="rank()">Explore Rankings</button>
+</div>
+<div class="card">
+<h3>🎨 AI Image Generation</h3>
+<input id="image" placeholder="Describe your image">
+<button onclick="generateImage()">Generate Image</button>
+</div>
+<div class="card">
+<h3>🎬 Video Creation</h3>
+<input id="video" placeholder="Enter video topic">
+<button onclick="makeVideo()">Create Video Script</button>
+</div>
+<div class="card">
+<h3>▶ YouTube Studio</h3>
+<input id="youtube" placeholder="Enter YouTube video topic">
+<button onclick="youtube()">Create YouTube Content</button>
+</div>
+</div>
+<div class="card" style="margin-top:20px">
+<h3>AI Workspace</h3>
+<textarea id="result" rows="8" placeholder="Your results will appear here..."></textarea>
+</div>
+</main>
+<footer>© 2026 AMAN AI | Hindi & English</footer>
+<script>
+function show(text){
+document.getElementById("result").value=text;
+}
+function search(){
+let q=document.getElementById("research").value;
+if(!q)return alert("Enter a topic");
+show("Research topic: "+q+"\n\nLive research API connection required.");
+}
+function rank(){
+let q=document.getElementById("ranking").value;
+if(!q)return alert("Enter a ranking topic");
+show("Ranking request: "+q+"\n\nVerified ranking data API connection required.");
+}
+function generateImage(){
+let q=document.getElementById("image").value;
+if(!q)return alert("Describe an image");
+show("Image prompt: "+q+"\n\nAI image generation API connection required.");
+}
+function makeVideo(){
+let q=document.getElementById("video").value;
+if(!q)return alert("Enter a video topic");
+show("Video topic: "+q+"\n\nProfessional video rendering API connection required.");
+}
+function youtube(){
+let q=document.getElementById("youtube").value;
+if(!q)return alert("Enter a YouTube topic");
+show("YouTube topic: "+q+"\n\nYouTube content creation workspace ready for API integration.");
+}
+</script>
+</body>
+</html>
